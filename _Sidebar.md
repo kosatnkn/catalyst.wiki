@@ -2,4 +2,4 @@
 
 ## Architecture
 
-- [REST Endpoints](https://github.com/kosatnkn/catalyst/wiki/RESTful-Endpoints)
+- [REST Endpoints](https://github.com/kosatnkn/catalyst/wiki/REST-Endpoints)
