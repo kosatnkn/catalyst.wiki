@@ -1,5 +1,5 @@
 - [Home](https://github.com/kosatnkn/catalyst/wiki)
 
-## Architecture
+### Architecture
 
 - [REST Endpoints](https://github.com/kosatnkn/catalyst/wiki/REST-Endpoints)
