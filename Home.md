@@ -1,1 +1,1 @@
-Welcome to the catalyst wiki!
+Welcome to the `Catalyst` wiki!
