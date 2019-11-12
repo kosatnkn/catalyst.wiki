@@ -1,1 +1,0 @@
-`Catalyst` follows following conventions when creating and maintaining REST endpoints. These are not hard written rules, rather the summary of best practices that will enable building of cleaner, concise and more maintainable REST APIs.
