@@ -12,3 +12,40 @@ We created Catalyst to be used as a base for creating REST web services in Go. I
 - Request mapper
 - Response mapper and a Transformer
 - Application Metrics
+
+```text
+     + -------- +                + ------- +
+     | RESPONSE |                | REQUEST |
+     + -------- +                + ------- +
+          /\                         ||
+          ||                         \/
+          ||                  + ------------ +  =>  + ---------- +
+          ||                  |    Router    |      | Middleware |
+          ||                  + ------------ +  <=  + ---------- +
+          ||                             ||
+          ||                             ||
+     + --------------------------- +     ||
+     | Transformer | Error Handler |     ||
+     + --------------------------- +     ||
+                                /\       ||
+                                ||       \/
+                            + -------------- +  =>  + --------- +
+                            |   Controller   |      | Validator |
+                            + -------------- +  <=  + --------- +
+                                /\       ||
+                                ||       \/
+                            + -------------- +
+                            |    Use Case    |
+                            + -------------- +
+                                /\       ||
+                                ||       \/
+              ______________________________________________
+               + ------- +    + ---------- +    + ------- +
+               | Adapter |    | Repository |    | Service |
+               + ------- +    + ---------- +    + ------- +
+                  /\  ||         /\    ||          /\  ||
+                  ||  \/         ||    \/          ||  \/
+               + ------- +    + ---------- +    + ------- +
+               | Library |    |  Database  |    |   APIs  |
+               + ------- +    + ---------- +    + ------- +
+```
