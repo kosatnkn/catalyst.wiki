@@ -2,4 +2,6 @@
 
 ### Architecture
 
-- [REST Endpoints](https://github.com/kosatnkn/catalyst/wiki/REST-Endpoints)
+- [REST Conventions](https://github.com/kosatnkn/catalyst/wiki/REST-Conventions)
+- [Clean Architecture](https://github.com/kosatnkn/catalyst/wiki/Clean-Architecture)
+- [Implementation](https://github.com/kosatnkn/catalyst/wiki/Implementation)
