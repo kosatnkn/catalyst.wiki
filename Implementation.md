@@ -7,9 +7,9 @@ Here is the request, response cycle that Catalyst works with. We will discuss im
      + -------- +                + ------- +
           /\                         ||
           ||                         \/
-          ||                  + ------------ +  =>  + --------------------- +
-          ||                  |    Router    |      | Unpacker | Middleware |
-          ||                  + ------------ +  <=  + --------------------- +
+          ||                  + ------------ +  =>  + ---------- +
+          ||                  |    Router    |      | Middleware |
+          ||                  + ------------ +  <=  + ---------- +
           ||                             ||
           ||                             ||
      + --------------------------- +     ||
@@ -17,9 +17,9 @@ Here is the request, response cycle that Catalyst works with. We will discuss im
      + --------------------------- +     ||
                                 /\       ||
                                 ||       \/
-                            + -------------- +  =>  + --------- +
-                            |   Controller   |      | Validator |
-                            + -------------- +  <=  + --------- +
+                            + -------------- +  =>  + -------------------- +
+                            |   Controller   |      | Unpacker | Validator |
+                            + -------------- +  <=  + -------------------- +
                                 /\       ||
                                 ||       \/
                             + -------------- +
