@@ -1,5 +1,3 @@
-### Service Startup
-
 Before catering for web requests the service needs to be started. Catalyst starts itself by executing following steps in order.
 - Parse configurations
 - Resolve Container
@@ -24,3 +22,5 @@ The router is initialized by passing in the resolved container.
 ### Run Server
 
 Once everything is done the web server is started by passing in application configurations, router and the container.
+
+If metrics are enabled in configurations Catalyst will also start a separate Prometheus metric server to expose service metrics.
