@@ -29,9 +29,9 @@ We created Catalyst to be used as a base for creating REST web services in Go. I
      + --------------------------- +     ||
                                 /\       ||
                                 ||       \/
-                            + -------------- +  =>  + --------- +
-                            |   Controller   |      | Validator |
-                            + -------------- +  <=  + --------- +
+                            + -------------- +  =>  + -------------------- +
+                            |   Controller   |      | Unpacker | Validator |
+                            + -------------- +  <=  + -------------------- +
                                 /\       ||
                                 ||       \/
                             + -------------- +
