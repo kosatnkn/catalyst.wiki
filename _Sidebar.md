@@ -10,4 +10,4 @@
 
 ### Aspects
 
-- [Overview](https://github.com/kosatnkn/catalyst/wiki/Aspaects)
+- [Overview](https://github.com/kosatnkn/catalyst/wiki/Aspects)
