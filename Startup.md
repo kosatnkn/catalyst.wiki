@@ -24,3 +24,25 @@ The router is initialized by passing in the resolved container.
 Once everything is done the web server is started by passing in application configurations, router and the container.
 
 If metrics are enabled in configurations Catalyst will also start a separate Prometheus metric server to expose service metrics.
+
+
+> Steps of the startup process is chained together so that output from one step becomes the input for the next step.
+```go
+    func main() {
+
+        // show splash screen when starting
+        splash.Show(splash.StyleShadow)
+
+        // parse all configurations
+        cfg := config.Parse("./config")
+
+        // resolve the container using parsed configurations
+        ctr := container.Resolve(cfg)
+
+        // initialize the router
+        r := router.Init(ctr)
+
+        // start the server to handle requests
+        server.Run(cfg.AppConfig, r, ctr)
+    }
+```
