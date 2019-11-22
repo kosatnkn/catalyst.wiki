@@ -3,9 +3,9 @@ The complete directory structure of Catalyst is as follows.
 Catalyst follows the following set of rules when naming directories and files.
 - All directory names are in **LOWER CASE**
 - Use separate files for separate structs and interfaces (Only a single struct or interface can be withing a file)
-- Use **PASCAL CASE** for to name a file that has a struct or an interface
+- Use **PASCAL CASE** to name a file that has a struct or an interface
 - Use **LOWER SNAKE CASE** for files that only has functions
-- USE **LOWE SNAKE CASE** for configuration file names 
+- USE **LOWER SNAKE CASE** for configuration file names 
 
 ```text
 catalyst
