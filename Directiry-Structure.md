@@ -1,6 +1,6 @@
 The complete directory structure of Catalyst is as follows.
 
-Catalyst follows a set of rules when naming files and folders.
+Catalyst follows the following set of rules when naming directories and files.
 - All directory names are in **LOWER CASE**
 - Use separate files for separate structs and interfaces (Only a single struct or interface can be withing a file)
 - Use **PASCAL CASE** for to name a file that has a struct or an interface
