@@ -29,4 +29,4 @@
 
 ### Acknowledgements
 
-- [Third Party Packages](https://github.com/kosatnkn/catalyst/wiki/Third-Party-Packages)
+- [Third Party](https://github.com/kosatnkn/catalyst/wiki/Third-Party)
