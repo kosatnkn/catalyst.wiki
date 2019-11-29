@@ -11,7 +11,7 @@
 ### Aspects
 
 - [Overview](https://github.com/kosatnkn/catalyst/wiki/Aspects)
-- [Configuration Parsing]()
+- [Configuration Parsing](https://github.com/kosatnkn/catalyst/wiki/Configuration-Parsing)
 - [Container Resolving]()
 - [Error Handling]()
 - [Metrics]()
