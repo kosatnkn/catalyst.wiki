@@ -12,7 +12,7 @@ Catalyst uses a single **Config** object that holds more fine grained configurat
 }
 ```
 
-All configurations reside in `/config` directory as `.yaml` files. Such `.yaml` file is represented with a struct in the `config` package. For an example all app configurations are in `/config/app.yaml` file and the corresponding config object for the file is in `/app/config/` package and it looks like this.
+All configurations reside in `/config` directory as `.yaml` files. Such a `.yaml` file is represented with a struct in the `config` package. For an example all app configurations are in `/config/app.yaml` file and the corresponding config object for the file is in `/app/config/` package and it looks like this.
 ```go
     type AppConfig struct {
 	Name     string       `yaml:"name"`
