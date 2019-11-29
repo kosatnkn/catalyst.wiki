@@ -2,7 +2,7 @@
 
 ### Overview
 
-Catalyst uses a single **Config** object that holds more fine grained configuration objects. It looks like this
+Catalyst uses a single **Config** object that holds more fine grained configuration objects. It looks like this.
 ```go
     type Config struct {
 	AppConfig      AppConfig
