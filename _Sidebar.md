@@ -13,7 +13,7 @@
 - [Overview](https://github.com/kosatnkn/catalyst/wiki/Aspects)
 - [Configuration Parsing](https://github.com/kosatnkn/catalyst/wiki/Configuration-Parsing)
 - [Container Resolving](https://github.com/kosatnkn/catalyst/wiki/Container-Resolving)
-- [Error Handling]()
+- [Error Handling](https://github.com/kosatnkn/catalyst/wiki/Error-Handling)
 - [Metrics]()
 - [Request Unpacking]()
 - [Structure Validation]()

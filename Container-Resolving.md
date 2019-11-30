@@ -1,3 +1,5 @@
+**Package** `/app/container`
+
 ### Overview
 
 Catalyst uses a simple container to hold resolved dependencies.
