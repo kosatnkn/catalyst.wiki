@@ -6,11 +6,11 @@ Catalyst uses a global error handler to deal with errors in a consistent manner.
 
 Error handling logic usually looks like this in the controller.
 ```go
-    samples, err := ctl.sampleUseCase.Get(ctx)
-	if err != nil {
-		response.Error(ctx, w, err, ctl.container.Adapters.Log)
-		return
-	}
+samples, err := ctl.sampleUseCase.Get(ctx)
+if err != nil {
+    response.Error(ctx, w, err, ctl.container.Adapters.Log)
+    return
+}
 ```
 
 > NOTE: The error handler is called through the `/app/transport/response` package so that we have a single point to deal with both normal and error responses.
@@ -53,24 +53,24 @@ Errors have one of two formats depending on its type.
 
 **Generic Errors**
 ```json
-    {
-        "errors": {
-            "type": "Error Type",
-            "code": 0,
-            "message": "",
-            "trace": ""
-        }
+{
+    "errors": {
+        "type": "Error Type",
+        "code": 0,
+        "message": "",
+        "trace": ""
     }
+}
 ```
 
 **Validation Errors**
 ```json
-    {
-        "errors": {
-            "type": "Validation Errors",
-            "trace": {
-                "fieldName": "validation error"
-            }
+{
+    "errors": {
+        "type": "Validation Errors",
+        "trace": {
+            "fieldName": "validation error"
         }
     }
+}
 ```

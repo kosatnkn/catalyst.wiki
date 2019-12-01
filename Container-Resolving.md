@@ -10,7 +10,7 @@ The container is nothing more than a struct that has three major components.
 - Services (access to third party web APIs)
 
 ```go
-    type Container struct {
+type Container struct {
 	Adapters     Adapters
 	Repositories Repositories
 	Services     Services
@@ -21,7 +21,7 @@ Each of these components is in turn a struct that contains fields whose data typ
 
 For an example the `Adapters` struct looks like this.
 ```go
-    type Adapters struct {
+type Adapters struct {
 	DB        adapters.DBAdapterInterface
 	DBTrans   adapters.DBTxAdapterInterface
 	Log       adapters.LogAdapterInterface
@@ -36,7 +36,7 @@ What is meant by the term *resolving of dependencies* is this.
 
 Let's take the **Adapters** struct above as the example. Notice that all data types of this struct are interfaces. Let's look at one such interface **DBAdapterInterface**.
 ```go
-    type DBAdapterInterface interface {
+type DBAdapterInterface interface {
 
 	// Query runs a query and return the result.
 	Query(ctx context.Context, query string, parameters map[string]interface{}) ([]map[string]interface{}, error)

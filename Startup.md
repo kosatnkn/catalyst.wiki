@@ -28,21 +28,21 @@ If metrics are enabled in configurations Catalyst will also start a separate Pro
 
 > Steps of the startup process is chained together so that output from one step becomes the input for the next step.
 ```go
-    func main() {
+func main() {
 
-        // show splash screen when starting
-        splash.Show(splash.StyleShadow)
+    // show splash screen when starting
+    splash.Show(splash.StyleShadow)
 
-        // parse all configurations
-        cfg := config.Parse("./config")
+    // parse all configurations
+    cfg := config.Parse("./config")
 
-        // resolve the container using parsed configurations
-        ctr := container.Resolve(cfg)
+    // resolve the container using parsed configurations
+    ctr := container.Resolve(cfg)
 
-        // initialize the router
-        r := router.Init(ctr)
+    // initialize the router
+    r := router.Init(ctr)
 
-        // start the server to handle requests
-        server.Run(cfg.AppConfig, r, ctr)
-    }
+    // start the server to handle requests
+    server.Run(cfg.AppConfig, r, ctr)
+}
 ```
