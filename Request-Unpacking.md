@@ -14,7 +14,7 @@ type UnpackerInterface interface {
 }
 ```
 
-By implementing this interface all Unpackers will implement a `RequiredFormat` function that will return the expected data structure by that unpacker.
+By implementing this interface all unpackers will implement a `RequiredFormat` function that will return the expected data structure by that unpacker.
 
 Following is an example.
 ```go
@@ -39,5 +39,15 @@ func (u *SampleUnpacker) RequiredFormat() string {
 		"name": "<string>",
 		"password": "<string>"
 	}`
+}
+```
+
+The unpacker will be used as follows.
+```go
+// unpack request
+sampleUnpacker := unpackers.NewSampleUnpacker()
+err := request.Unpack(r, sampleUnpacker)
+if err != nil {
+    // handle error
 }
 ```

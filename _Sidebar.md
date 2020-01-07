@@ -16,16 +16,8 @@
 - [Error Handling](https://github.com/kosatnkn/catalyst/wiki/Error-Handling)
 - [Metrics](https://github.com/kosatnkn/catalyst/wiki/Metrics)
 - [Request Unpacking](https://github.com/kosatnkn/catalyst/wiki/Request-Unpacking)
-- [Request Validation]()
-- [Response Transformation]()
-- [Response Mapping]()
-- [Database Adapters]()
-- [DB Transaction Handling]()
-- [Logging]()
-
-### Examples
-
-- [Sample Set]()
+- [Request Validation](https://github.com/kosatnkn/catalyst/wiki/Request-Validating)
+- [Response Transformation](https://github.com/kosatnkn/catalyst/wiki/Response-Transformation)
 
 ### Acknowledgements
 
