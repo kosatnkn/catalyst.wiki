@@ -17,7 +17,7 @@ type Container struct {
 }
 ```
 
-Each of these components is in turn a struct that contains fields whose data types are **interfaces**. This is very important. If you don't have interface types for these fields your dependencies will be tightly coupled. We use interface types to ensure **dependency inversion**, otherwise known as *code to interface* strategy.
+Each of these components is in turn a struct that contains fields whose data types are **interfaces**. This is very important. If you don't have interface types for these fields your dependencies will be tightly coupled. We use interface types to enable **dependency inversion**.
 
 For an example the `Adapters` struct looks like this.
 ```go
@@ -32,7 +32,7 @@ type Adapters struct {
 
 
 ### Dependency Resolution
-What is meant by the term *resolving of dependencies* is this.
+What is meant by the term *resolution of dependencies*.
 
 Let's take the **Adapters** struct above as the example. Notice that all data types of this struct are interfaces. Let's look at one such interface **DBAdapterInterface**.
 ```go
@@ -49,7 +49,9 @@ type DBAdapterInterface interface {
 }
 ```
 
-Now you can bind any object that implements the **DBAdapterInterface** to the **DB** filed of the **Adapters** struct (i.e. MySQLAdapter, PostgresAdapter). This is how you achieve inversion of control.
+Now you can bind any object that implements the **DBAdapterInterface** to the **DB** filed of the **Adapters** struct (i.e. MySQLAdapter, PostgresAdapter). This is how you achieve coding to interface in other parts of the code.
+
+Currently all resolved dependencies return a **singleton**. It is very important to remember this. Because if you change an internal property value of a dependency in one request it will be there for all subsequent requests as well.
 
 The order that you resolve these dependencies matter. First you resolve low level dependencies and then move on to high level dependencies.
 

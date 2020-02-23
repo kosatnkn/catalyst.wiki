@@ -3,7 +3,7 @@ The complete directory structure of Catalyst is as follows.
 Catalyst follows the following set of rules when naming directories and files.
 - All directory names are in **LOWER CASE**
 - Use separate files for separate structs and interfaces (Only a single struct or interface can be withing a file)
-- Use **PASCAL CASE** to name a file that has a struct or an interface
+- Use **PASCAL CASE** to name a file that has a **struct** or an **interface**
 - Use **LOWER SNAKE CASE** for files that only has functions
 - USE **LOWER SNAKE CASE** for configuration file names 
 
@@ -22,51 +22,54 @@ catalyst
     |   |   ├── resolver_repositories.go
     |   |   ├── resolver_services.go
     |   |   └── resolver.go
-    |   ├── controllers/
-    |   |   └── SampleController.go
-    |   ├── error/
+    |   ├── errors/
+    |   |   └── ServerError.go
+    |   ├── http/
+    |   |   ├── controllers/
+    |   |   |   └── SampleController.go
+    |   |   ├── error/
+    |   |   |   ├── formatter.go
+    |   |   |   └── handler.go
+    |   |   ├── errors/
+    |   |   |   ├── MiddlewareError.go
+    |   |   |   └── ValidationError.go
     |   |   ├── transformers/
     |   |   |   ├── ErrorTransformer.go
     |   |   |   └── ValidationErrorTransformer.go
-    |   |   ├── types/
-    |   |   |   ├── AdapterError.go
-    |   |   |   ├── MiddlewareError.go
-    |   |   |   ├── RepositoryError.go
-    |   |   |   ├── ServerError.go
-    |   |   |   ├── ServiceError.go
-    |   |   |   └── ValidationError.go
-    |   |   ├── formatter.go
-    |   |   └── handler.go
+    |   |   ├── metrics/
+    |   |   |   └── metrics.go
+    |   |   ├── middleware/
+    |   |   |   ├── MetricsMiddleware.go
+    |   |   |   ├── RequestAlterMiddleware.go
+    |   |   |   └── RequestCheckerMiddleware.go
+    |   |   ├── request/
+    |   |   |   ├── unpackers/
+    |   |   |   |   └── SampleUnpacker.go
+    |   |   |   ├── unpacker.go
+    |   |   |   └── UnpackerInterface.go
+    |   |   └── response/
+    |   |   |   ├── mappers/
+    |   |   |   |   ├── Data.go
+    |   |   |   |   └── Error.go 
+    |   |   |   ├── transformers/
+    |   |   |   |   ├── ErrorTransformer.go
+    |   |   |   |   ├── SampleTransformer.go
+    |   |   |   |   ├── TransformerInterface.go
+    |   |   |   |   └── ValidationErrorTransformer.go
+    |   |   |   ├── responder.go
+    |   |   |   ├── transformer.go
+    |   |   ├── router/
+    |   |   |   └── router.go
+    |   |   ├── server/
+    |   |   |   └── runner.go
     |   ├── metrics/
-    |   |   ├── initializer.go
-    |   |   └── metrics.go
-    |   ├── middleware/
-    |   |   ├── MetricsMiddleware.go
-    |   |   ├── RequestAlterMiddleware.go
-    |   |   └── RequestCheckerMiddleware.go
-    |   ├── router/
-    |   |   └── router.go
-    |   ├── server/
-    |   |   ├── metrics.go
-    |   |   └── runner.go
+    |   |   ├── registerer.go
+    |   |   └── server.go
     |   ├── splash/
     |   |   ├── shower.go
     |   |   └── styles.go
-    |   └── transport/
-    |       ├── request/
-    |       |   ├── unpackers/
-    |       |   |   └── SampleUnpacker.go
-    |       |   ├── unpacker.go
-    |       |   └── UnpackerInterface.go
-    |       └── response/
-    |           ├── mappers/
-    |           ├── Data.go
-    |           |   └── Error.go 
-    |           ├── transformers/
-    |           |   └── SampleTransformer.go
-    |           ├── responder.go
-    |           ├── transformer.go
-    |           └── TransformerInterface.go
+    |   └── validator/
+    |       └── validator.go
     ├── config/
     |   ├── app.yaml
     |   ├── database.yaml
@@ -89,7 +92,7 @@ catalyst
     |   |       └── SampleServiceInterface.go
     |   ├── entities/
     |   |   └── Sample.go
-    |   ├── error/
+    |   ├── errors/
     |   |   └── DomainError.go
     |   ├── globals/
     |   |   └── context.go
@@ -107,6 +110,10 @@ catalyst
     |   |   ├── PostgresAdapter.go
     |   |   ├── PostgresTxAdapter.go
     |   |   └── ValidatorAdapter.go
+    |   ├── errors/   
+    |   |   ├── AdapterError.go
+    |   |   ├── RepositoryError.go
+    |   |   └── ServiceError.go
     |   ├── repositories/
     |   |   └── SampleRepository.go
     |   └── services/
