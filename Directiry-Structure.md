@@ -84,8 +84,7 @@ catalyst
     |   |   ├── adapters/
     |   |   |   ├── DBAdapterInterface.go
     |   |   |   ├── DBTxAdapterInterface.go
-    |   |   |   ├── LogAdapterInterface.go
-    |   |   |   └── ValidatorAdapterInterface.go
+    |   |   |   └── LogAdapterInterface.go
     |   |   ├── repositories/
     |   |   |   └── SampleRepositoryInterface.go
     |   |   └── services/
@@ -120,9 +119,11 @@ catalyst
     |       └── SampleService.go
     ├── logs/
     |   └── .gitignore
+    ├── .dockerignore
     ├── .gitignore
     ├── .travis.yaml
     ├── doc.go
+    ├── Dockerfile
     ├── LICENSE
     ├── README.md
     ├── go.mod

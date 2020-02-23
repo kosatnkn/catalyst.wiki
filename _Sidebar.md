@@ -14,18 +14,10 @@
 - [Configuration Parsing](https://github.com/kosatnkn/catalyst/wiki/Configuration-Parsing)
 - [Container Resolving](https://github.com/kosatnkn/catalyst/wiki/Container-Resolving)
 - [Error Handling](https://github.com/kosatnkn/catalyst/wiki/Error-Handling)
-- [Metrics]()
-- [Request Unpacking]()
-- [Structure Validation]()
-- [Response Transformation]()
-- [Response Mapping]()
-- [Database Adapters]()
-- [DB Transaction Handling]()
-- [Logging]()
-
-### Examples
-
-- [Sample Set]()
+- [Metrics](https://github.com/kosatnkn/catalyst/wiki/Metrics)
+- [Request Unpacking](https://github.com/kosatnkn/catalyst/wiki/Request-Unpacking)
+- [Request Validation](https://github.com/kosatnkn/catalyst/wiki/Request-Validating)
+- [Response Transformation](https://github.com/kosatnkn/catalyst/wiki/Response-Transformation)
 
 ### Acknowledgements
 
