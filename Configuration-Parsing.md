@@ -26,4 +26,4 @@ type AppConfig struct {
 
 ### Parsing
 
-When parsing configurations the parser will look for configurations in the specified directory (by default this is `/config`). Once parsed it will populate and return the `Config` object.
+When parsing configurations the parser will look for configurations in the specified directory (by default this is `/configs`). Once parsed it will populate and return the `Config` object.
